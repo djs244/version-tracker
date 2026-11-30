@@ -1,1 +1,6 @@
-{"schema":1,"tool":"hr-peoplesoft-extension","latest":"1.4.1"}
+{
+  "schema": 1,
+  "tool": "hr-yulink-updater",
+  "latest": "1.4.1",
+  "released": "2026-11-30"
+}
