@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "tool": "hr-peoplesoft-notification-templ-updater",
+  "latest": "1.4.0",
+  "released": "2026-11-30",
+  "summary": "Adds alert definitions and a setup walkthrough."
+}
