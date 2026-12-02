@@ -1,1 +1,1 @@
-{"schema":1,"tool":"hr-peoplesoft-extension","latest":"1.9.2","released":"2026-11-30","summary":"Build queries runs faster: it no longer pauses before reading a page that has not changed."}
+{"schema":1,"tool":"hr-peoplesoft-extension","latest":"1.9.3","released":"2026-12-01","summary":"Run queries takes up to 250 queries per run list (was 100)."}
