@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "tool": "erp-test-studio",
-  "latest": "0.1.0",
-  "released": "2026-12-03"
+  "tool": "erp-probe-recorder",
+  "latest": "0.1.5",
+  "released": "2026-12-11"
 }
