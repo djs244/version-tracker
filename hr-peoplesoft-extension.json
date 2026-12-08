@@ -1,1 +1,1 @@
-{"schema":1,"tool":"hr-peoplesoft-extension","latest":"1.9.3","released":"2026-12-01","summary":"Run queries takes up to 250 queries per run list (was 100)."}
+{"schema":1,"tool":"hr-peoplesoft-extension","latest":"1.9.4","released":"2026-12-07","summary":"EI apply puts back missing leading zeros on combo codes; Dry run and apply in one press takes up to 250 paylines (was 50)."}
