@@ -1,1 +1,1 @@
-{"schema":1,"tool":"hr-peoplesoft-extension","latest":"1.9.4","released":"2026-12-07","summary":"EI apply puts back missing leading zeros on combo codes; Dry run and apply in one press takes up to 250 paylines (was 50)."}
+{"schema":1,"tool":"hr-peoplesoft-extension","latest":"1.9.5","released":"2026-12-07","summary":"EI row 1 takes the lowest Addl # row's Account Code when a payline's listed rows have different codes (was skipped)."}
