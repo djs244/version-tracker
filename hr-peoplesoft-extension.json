@@ -1,1 +1,1 @@
-{"schema":1,"tool":"hr-peoplesoft-extension","latest":"1.9.5","released":"2026-12-07","summary":"EI row 1 takes the lowest Addl # row's Account Code when a payline's listed rows have different codes (was skipped)."}
+{"schema":1,"tool":"hr-peoplesoft-extension","latest":"1.9.6","released":"2026-12-09","summary":"EI period correction skips GSR-only earnings rows (no EI box needed); the PUM 55 sandbox is a test site."}
