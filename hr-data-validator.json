@@ -1,6 +1,7 @@
 {
   "schema": 1,
   "tool": "hr-data-validator",
-  "latest": "1.7.0",
-  "released": "2026-12-09"
+  "latest": "1.8.0",
+  "released": "2026-12-09",
+  "summary": "A Two-file comparison rule type with the LTD Validation check, column headings typed one per line, and an updated Copilot kit."
 }
