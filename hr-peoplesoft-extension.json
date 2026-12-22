@@ -1,1 +1,1 @@
-{"schema":1,"tool":"hr-peoplesoft-extension","latest":"1.9.6","released":"2026-12-09","summary":"EI period correction skips GSR-only earnings rows (no EI box needed); the PUM 55 sandbox is a test site."}
+{"schema":1,"tool":"hr-peoplesoft-extension","latest":"1.9.7","released":"2026-12-22","summary":"Safety fixes for EI Apply, Smart HR Cancel and Build queries, and updated guides. Smart HR cancellation on Production stays paused."}
