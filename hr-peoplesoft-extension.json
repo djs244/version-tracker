@@ -1,1 +1,1 @@
-{"schema":1,"tool":"hr-peoplesoft-extension","latest":"1.9.7","released":"2026-12-22","summary":"Safety fixes for EI Apply, Smart HR Cancel and Build queries, and updated guides. Smart HR cancellation on Production stays paused."}
+{"schema":1,"tool":"hr-peoplesoft-extension","latest":"1.9.8","released":"2026-12-24","summary":"Adds single-pass Build & save in Build queries (try on a test site first) and updated guides. Smart HR cancellation on Production stays paused."}
